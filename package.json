@@ -1,0 +1,24 @@
+{
+  "name": "assessment-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "npm run build && npm start",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/app.js",
+    "test": "npm run build && node --test dist/tests/cartService.test.js dist/tests/http.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.17.10",
+    "typescript": "^5.7.2"
+  }
+}
